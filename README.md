@@ -49,7 +49,8 @@ This project is simulated using **Wokwi**.
 
 Example:
 
-![Circuit Diagram](images/circuit.png)
+![Circuit Diagram]<img width="482" height="395" alt="image" src="https://github.com/user-attachments/assets/66cb315a-56ad-4880-8994-16e653ee8b10" />
+
 
 ---
 
